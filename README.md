@@ -1,1 +1,1 @@
-# Generative-AI-Course-With-Langchain-and-Huggingface
+# GenAI_Self-Learning
